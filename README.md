@@ -7,6 +7,7 @@ Each example is a standalone C program. Start with traversal to see how input an
 | Program | What it does | Worst-case time for the operation |
 | --- | --- | --- |
 | [Traversal](arrays/traversal.c) | Print each element in order | O(n) |
+| [Largest element](arrays/largest.c) | Track the largest value seen so far | O(n) |
 | [Insertion](arrays/insertion.c) | Shift right and insert a value | O(n) |
 | [Deletion](arrays/deletion.c) | Remove a value by position and shift left | O(n) |
 | [Linear search](arrays/linear_search.c) | Find the first matching position | O(n) |
